@@ -69,13 +69,14 @@ Install dependencies
 pip install -r requirements.txt
 ```
 
-Example Usage
+## Example Usage
 
 Input
-
+```
 YouTube Video ID: dQw4w9WgXcQ
 Question: What is the main topic of the video?
-
+```
 Output
-
+```
 The video discusses...
+```
